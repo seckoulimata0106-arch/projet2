@@ -1,0 +1,118 @@
+ A* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8eef7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu de navigation horizontal */
+nav {
+    background-color:#a74994fe ;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    background-color:#a74994fe ;
+    display: inline-block; 
+}
+
+nav a:hover {
+    background-color: #a74994fe;
+}
+
+/* Centrer le contenu des pages */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #a74994fe;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #a74994fe;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Styliser les sections */
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f8f9fb;
+    border-radius: 8px;
+    border-left: 4px solid #60206b;
+}
+
+/* Styliser le formulaire et le bouton */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #a74994fe;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #a74994fe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    align-self: flex-start;
+}
+
+button:hover {
+    background-color: #a52e8b;
+}
